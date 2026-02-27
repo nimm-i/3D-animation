@@ -51,5 +51,5 @@ This project implements a space shuttle animation using Unity, with fully proced
 - Clouds: https://www.pngwing.com/en/free-png-zwemm  
 - Moon model: https://poly.pizza/m/9OPocAqXM0u  
 - Saturn texture: https://www.solarsystemscope.com/textures/  
-- Asteroid texture: https://www.texturecan.com/details/136/  
-- Background (stars, nebula): Drawn by @Dominic418
+- Asteroid texture: https://www.texturecan.com/details/136/
+- Background (stars, nebula): Drawn by [@Dominic418](https://github.com/Dominic418)
