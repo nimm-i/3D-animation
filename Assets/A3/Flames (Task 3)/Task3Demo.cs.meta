@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 42c10a789ddf064469511264084070c9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - flameMaterial: {fileID: 2100000, guid: 5fe57d8626e86034fb130835ff73b751, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
